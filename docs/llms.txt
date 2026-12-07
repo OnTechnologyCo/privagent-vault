@@ -1,0 +1,7 @@
+# PrivAgent Vault — Zero-Exposure Enterprise AI Agent Privacy Layer
+
+> Role-based PII & secret shielding, local reversible restoration, and verifiable compliance attestation receipts for enterprise AI agents.
+
+- Live Console: https://ontechnologyco.github.io/privagent-vault/
+- GitHub Repository: https://github.com/OnTechnologyCo/privagent-vault
+- Release v1.0.0: https://github.com/OnTechnologyCo/privagent-vault/releases/tag/v1.0.0
